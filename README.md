@@ -23,3 +23,10 @@ Many of my builds begin with one thought: *"How would I make this work?"*
 - **Live Sign Language Translator:** hand gestures to text using Python, OpenCV and Raspberry Pi.
 - **TempAlert:** Android app in Java for environmental and inventory monitoring.
 - **Adventure:** trip planning platform with Next.js, Node.js, PostgreSQL and Redis.
+## 📊 GitHub Stats
+
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=muralinaik1212&show_icons=true&theme=github_dark)
+
+![GitHub streak](https://streak-stats.demolab.com/?user=muralinaik1212&theme=github-dark-blue)
+
+![Most used languages](https://github-readme-stats.vercel.app/api/top-langs/?username=muralinaik1212&layout=compact&theme=github_dark)
