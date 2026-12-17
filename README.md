@@ -1,16 +1,21 @@
-## Hi there 👋
+💫 About Me
 
-<!--
-**muralinaik1212/muralinaik1212** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Final-year B.Tech Computer Science Engineering student at Presidency University, Bengaluru (2027 batch).
+I work on full-stack web development with React, Next.js, Node.js and PostgreSQL.
+I've also built Android, computer vision and IoT projects, and published a research paper on adaptive street lighting in IRE Journals.
 
-Here are some ideas to get you started:
+🌐 Socials
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+LinkedIn Email Portfolio
+
+💻 Tech Stack
+
+Show Image Show Image Show Image Show Image Show Image Show Image Show Image Show Image Show Image Show Image Show Image Show Image Show Image Show Image Show Image Show Image Show Image Show Image Show Image Show Image
+
+📊 GitHub Stats
+
+Show Image
+
+Show Image
+
+Show Image
