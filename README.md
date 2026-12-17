@@ -1,8 +1,10 @@
 # 💫 About Me
 
-Final-year B.Tech Computer Science Engineering student at Presidency University, Bengaluru (2027 batch).  
-**I mostly code in Python and Java.** I also work on full-stack web development with React, Next.js, Node.js and PostgreSQL.  
-I've also built Android, computer vision and IoT projects, and published a research paper on adaptive street lighting in IRE Journals.
+Final-year B.Tech Computer Science Engineering student at Presidency University, Bengaluru (2027 batch).
+
+Focused on full-stack web development, building web applications with React, Next.js, Node.js and PostgreSQL.
+
+Hands-on experience with REST APIs, database design, Redis caching and Android, plus computer vision and IoT projects on Raspberry Pi and ESP32. I like turning real problems into simple, reliable software.
 
 Hand me a problem worth solving and I'll dig in, learn what it takes, and turn it into something that runs.  
 Many of my builds begin with one thought: *"How would I make this work?"*
