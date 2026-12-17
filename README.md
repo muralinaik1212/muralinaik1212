@@ -19,13 +19,20 @@ Many of my builds begin with one thought: *"How would I make this work?"*
 
 ## 🚀 Featured Projects
 
-- **[Camera-Based Public Lighting](https://github.com/muralinaik1212/Public-Lighting-System):** zone-based adaptive street lighting with ESP32-CAM and Firebase.
-- **Live Sign Language Translator:** hand gestures to text using Python, OpenCV and Raspberry Pi.
-- **TempAlert:** Android app in Java for environmental and inventory monitoring.
-- **Adventure:** trip planning platform with Next.js, Node.js, PostgreSQL and Redis.
+<table>
+<tr>
+<td width="50%" valign="top"><img src="lighting.svg" width="100%" alt="Camera-Based Public Lighting"><br><b><a href="https://github.com/muralinaik1212/Public-Lighting-System">Camera-Based Public Lighting</a></b><br>Zone-based adaptive street lighting with ESP32-CAM and Firebase.</td>
+<td width="50%" valign="top"><img src="sign.svg" width="100%" alt="Live Sign Language Translator"><br><b>Live Sign Language Translator</b><br>Hand gestures to text using Python, OpenCV and Raspberry Pi.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="tempalert.svg" width="100%" alt="TempAlert"><br><b>TempAlert</b><br>Android app in Java for environmental and inventory monitoring.</td>
+<td width="50%" valign="top"><img src="adventure.svg" width="100%" alt="Adventure"><br><b>Adventure</b><br>Trip planning platform with Next.js, Node.js, PostgreSQL and Redis.</td>
+</tr>
+</table>
+
 ## 📊 GitHub Stats
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=muralinaik1212&show_icons=true&theme=github_dark)
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=muralinaik1212&show_icons=true&include_all_commits=true&theme=github_dark)
 
 ![GitHub streak](https://streak-stats.demolab.com/?user=muralinaik1212&theme=github-dark-blue)
 
